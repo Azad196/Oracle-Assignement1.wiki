@@ -65,3 +65,11 @@ Ans :
 
 
 
+## Q6. How to add datafile? How to resize datafile?
+
+## 1. How to add datafile?
+<img width="1188" height="202" alt="image" src="https://github.com/user-attachments/assets/54044f16-0956-449f-84d8-1c593a5472e2" />
+
+## 2. How to resize datafile?
+<img width="970" height="197" alt="image" src="https://github.com/user-attachments/assets/d53fc31e-b559-46a6-b1f8-82119db5545f" />
+
