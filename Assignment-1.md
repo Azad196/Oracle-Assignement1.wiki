@@ -23,4 +23,17 @@ Lets now change is back to false
 
 **Q3. What are the modes in startup?**
 
+Ans : There are basically 3 modes in Startup.
+1. Nomount
+2. Mount
+3. Open
+
+For Nomount
+<img width="836" height="295" alt="image" src="https://github.com/user-attachments/assets/f9403018-61ed-44fb-acdf-fcf3ddb7d39a" />
+
+For Mount
+<img width="391" height="147" alt="image" src="https://github.com/user-attachments/assets/acd300f0-220f-4a8f-abfe-207845ce5c25" />
+
+For open
+<img width="342" height="148" alt="image" src="https://github.com/user-attachments/assets/f80662ec-7668-4152-95fe-62160df440ca" />
 
