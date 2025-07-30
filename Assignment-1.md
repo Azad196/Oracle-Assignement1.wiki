@@ -28,15 +28,15 @@ Ans : There are basically 3 modes in Startup.
 2. Mount
 3. Open
 
-For Nomount
+## For Nomount
 <img width="836" height="295" alt="image" src="https://github.com/user-attachments/assets/f9403018-61ed-44fb-acdf-fcf3ddb7d39a" />
 
 
-For Mount
+## For Mount
 <img width="391" height="147" alt="image" src="https://github.com/user-attachments/assets/acd300f0-220f-4a8f-abfe-207845ce5c25" />
 
 
-For open
+## For open
 <img width="342" height="148" alt="image" src="https://github.com/user-attachments/assets/f80662ec-7668-4152-95fe-62160df440ca" />
 
 
@@ -48,19 +48,19 @@ Ans :
 
 ## **Q5. How to create tablespace (smallfile size)? How to create bigfile size tablespace? How to create undo tablespace? How to create temp tablespace?**
 
-1. How to create tablespace?
+## 1. How to create tablespace?
 <img width="1152" height="175" alt="image" src="https://github.com/user-attachments/assets/6b6dc9b1-b9f7-4db0-abdb-33a66cd14bd8" />
 
 
-2. How to create bigfile size tablespace?
+## 2. How to create bigfile size tablespace?
 <img width="1318" height="207" alt="image" src="https://github.com/user-attachments/assets/9de72e40-6120-4654-9933-1c91c071da23" />
 
 
-3. How to create undo tablespace?
+## 3. How to create undo tablespace?
 <img width="1282" height="203" alt="image" src="https://github.com/user-attachments/assets/b0812306-36c1-4791-8022-f9eb0c6cccd4" />
 
 
-4. How to create temp tablespace?
+## 4. How to create temp tablespace?
 <img width="1282" height="188" alt="image" src="https://github.com/user-attachments/assets/2241e1b4-28e0-4c2a-be07-f82e16848e48" />
 
 
