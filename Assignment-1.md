@@ -45,3 +45,23 @@ For open
 Ans : 
 <img width="1120" height="567" alt="image" src="https://github.com/user-attachments/assets/2fbcbe11-c2db-44e0-b179-2a85a21cab0a" />
 
+
+## **Q5. How to create tablespace (smallfile size)? How to create bigfile size tablespace? How to create undo tablespace? How to create temp tablespace?**
+
+1. How to create tablespace?
+<img width="1152" height="175" alt="image" src="https://github.com/user-attachments/assets/6b6dc9b1-b9f7-4db0-abdb-33a66cd14bd8" />
+
+
+2. How to create bigfile size tablespace?
+<img width="1318" height="207" alt="image" src="https://github.com/user-attachments/assets/9de72e40-6120-4654-9933-1c91c071da23" />
+
+
+3. How to create undo tablespace?
+<img width="1282" height="203" alt="image" src="https://github.com/user-attachments/assets/b0812306-36c1-4791-8022-f9eb0c6cccd4" />
+
+
+4. How to create temp tablespace?
+<img width="1282" height="188" alt="image" src="https://github.com/user-attachments/assets/2241e1b4-28e0-4c2a-be07-f82e16848e48" />
+
+
+
