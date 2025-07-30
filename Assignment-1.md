@@ -1,9 +1,9 @@
-**Q1. How to create **pfile **from **spfile**?**
+**Q1. How to create pfile from spfile?**
 
 Ans : <img width="527" height="200" alt="image" src="https://github.com/user-attachments/assets/f105dc0c-55e4-463e-b31c-be60ba5b2061" />
 
 
-**Q2. How to change parameter of **spfile**?**
+**Q2. How to change parameter of spfile?**
 
 Ans : For scope = spfile,
 Lets try to change .processes from 300 to 400.
@@ -21,6 +21,6 @@ Lets now change is back to false
 <img width="761" height="291" alt="image" src="https://github.com/user-attachments/assets/d4070e4b-d328-47cf-b0d6-6ab00d2aa7ef" />
 
 
-**Q3. What are the modes in **startup**?**
+**Q3. What are the modes in startup?**
 
 
