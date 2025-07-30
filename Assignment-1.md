@@ -39,3 +39,9 @@ For Mount
 For open
 <img width="342" height="148" alt="image" src="https://github.com/user-attachments/assets/f80662ec-7668-4152-95fe-62160df440ca" />
 
+
+## **Q4. What are the tablespace we have? In all 5 tablespaces what data are stored and purpose of all these tablespaces?**
+
+Ans : 
+<img width="1120" height="567" alt="image" src="https://github.com/user-attachments/assets/2fbcbe11-c2db-44e0-b179-2a85a21cab0a" />
+
